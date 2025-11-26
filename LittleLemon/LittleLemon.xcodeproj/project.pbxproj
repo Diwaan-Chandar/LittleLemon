@@ -11,6 +11,21 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		E192C1232ED4BC2C0096767F /* Database */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Database;
+			sourceTree = "<group>";
+		};
+		E192C1282ED4BCB70096767F /* Entity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		E192C12D2ED4BD880096767F /* Network */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Network;
+			sourceTree = "<group>";
+		};
 		E1E52A6F2EC0FE1E009A5552 /* LittleLemon */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LittleLemon;
@@ -32,6 +47,9 @@
 		E1E52A642EC0FE1E009A5552 = {
 			isa = PBXGroup;
 			children = (
+				E192C12D2ED4BD880096767F /* Network */,
+				E192C1282ED4BCB70096767F /* Entity */,
+				E192C1232ED4BC2C0096767F /* Database */,
 				E1E52A6F2EC0FE1E009A5552 /* LittleLemon */,
 				E1E52A6E2EC0FE1E009A5552 /* Products */,
 			);
@@ -61,6 +79,9 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				E192C1232ED4BC2C0096767F /* Database */,
+				E192C1282ED4BCB70096767F /* Entity */,
+				E192C12D2ED4BD880096767F /* Network */,
 				E1E52A6F2EC0FE1E009A5552 /* LittleLemon */,
 			);
 			name = LittleLemon;
